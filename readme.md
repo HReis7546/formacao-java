@@ -5,3 +5,4 @@
 3. Paelha
 4. Gelado
 5. Bolo de bolacha
+6. Café
